@@ -1,0 +1,21 @@
+{
+   "children": {
+      "node": {
+         "social-media-menu": {
+            "attributes": {
+               "visible": false
+            }
+         },
+         "more-games-menu": {
+            "attributes": {
+               "visible": false
+            }
+         },
+         "free-button": {
+            "attributes": {
+               "visible": false
+            }
+         }
+      }
+   }
+}

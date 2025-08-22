@@ -1,0 +1,176 @@
+{
+    "background": {
+        "r": 143,
+        "g": 111,
+        "b": 188
+    },
+    "level-search-bg": {
+        "r": 22,
+        "g": 16,
+        "b": 30
+    },
+    "level-search-bar-bg": {
+        "r": 50,
+        "g": 37,
+        "b": 68
+    },
+    "quick-search-bg": {
+        "r": 22,
+        "g": 16,
+        "b": 30
+    },
+    "difficulty-filters-bg": {
+        "r": 22,
+        "g": 16,
+        "b": 30
+    },
+    "length-filters-bg": {
+        "r": 22,
+        "g": 16,
+        "b": 30
+    },
+    "main-menu-bg": {
+        "r": 18,
+        "g": 13,
+        "b": 25
+    },
+    "main-menu-ground": {
+        "r": 38,
+        "g": 27,
+        "b": 53
+    },
+    "list-layer-bg": {
+        "r": 22,
+        "g": 16,
+        "b": 30
+    },
+    "list-cell-even": {
+        "r": 34,
+        "g": 25,
+        "b": 47
+    },
+    "list-cell-odd": {
+        "r": 18,
+        "g": 13,
+        "b": 25
+    },
+    "list-cell-selected": {
+        "r": 71,
+        "g": 53,
+        "b": 96
+    },
+    "comment-list-outline-brown": {
+        "r": 183,
+        "g": 132,
+        "b": 255
+    },
+    "comment-list-outline-blue": {
+        "r": 183,
+        "g": 132,
+        "b": 255
+    },
+    "comment-cell-even": {
+        "r": 34,
+        "g": 25,
+        "b": 47
+    },
+    "comment-cell-odd": {
+        "r": 18,
+        "g": 13,
+        "b": 25
+    },
+    "comment-cell-small-even": {
+        "r": 34,
+        "g": 25,
+        "b": 47
+    },
+    "comment-cell-small-odd": {
+        "r": 18,
+        "g": 13,
+        "b": 25
+    },
+    "comment-cell-bg-odd": {
+        "r": 23,
+        "g": 17,
+        "b": 33
+    },
+    "comment-cell-bg-even": {
+        "r": 22,
+        "g": 16,
+        "b": 30
+    },
+    "comment-list-layer-bg": {
+        "r": 22,
+        "g": 16,
+        "b": 30
+    },
+    "music-cell-odd": {
+        "r": 29,
+        "g": 22,
+        "b": 40
+    },
+    "music-cell-even": {
+        "r": 59,
+        "g": 44,
+        "b": 81
+    },
+    "info-description-bg": {
+        "r": 22,
+        "g": 16,
+        "b": 30
+    },
+    "edit-description-bg": {
+        "r": 22,
+        "g": 16,
+        "b": 30
+    },
+    "edit-name-bg": {
+        "r": 22,
+        "g": 16,
+        "b": 30
+    },
+    "play-loading-outer": {
+        "r": 22,
+        "g": 16,
+        "b": 30
+    },
+    "play-loading-center": {
+        "r": 59,
+        "g": 44,
+        "b": 81
+    },
+    "play-loading-inner": {
+        "r": 183,
+        "g": 132,
+        "b": 255
+    },
+    "play-loading-progress": {
+        "r": 0,
+        "g": 255,
+        "b": 255
+    },
+    "chest-opened-overlay": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+    },
+    "25-chest-opened-overlay": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+    },
+    "50-chest-opened-overlay": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+    },
+    "100-chest-opened-overlay": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+    }
+}

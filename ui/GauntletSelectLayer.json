@@ -1,0 +1,11 @@
+{
+    "children": {
+        "node": {
+            "info-button": {
+            "attributes": {
+                "visible": false
+                }
+            }
+        }
+    }
+}

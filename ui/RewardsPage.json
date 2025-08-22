@@ -1,0 +1,13 @@
+{
+    "children": {
+        "node": {
+            "free-button": {
+                "attributes": {
+                    "visible": false
+                }
+            }
+        }
+    } 
+}
+
+
